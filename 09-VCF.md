@@ -1,17 +1,17 @@
-### このセクションの概要
-VCF モジュールの製作方法を解説します
+### Overview of this section
+I will explain how to make a VCF module
 
-### リソース
-* [vcf_sch.pdf](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_sch.pdf) 回路図
-* [vcf_brd.pdf](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_brd.pdf) プリント基板パタン
-* [vcf_brd_cmp.pdf](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_brd_cmp.pdf) プリント基板部品面
-* [パーツリスト](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_parts_list.md)
-* [Analog2.0 説明書 vol.9 VCF の製作](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_doc.pdf)
+### Resources
+* [vcf_sch.pdf] (https://github.com/tendigits/analog2.0/blob/master/09_vcf/vcf_sch.pdf) Schematic
+* [vcf_brd.pdf] (https://github.com/tendigits/analog2.0/blob/master/09_vcf/vcf_brd.pdf) Printed circuit board pattern
+* [vcf_brd_cmp.pdf] (https://github.com/tendigits/analog2.0/blob/master/09_vcf/vcf_brd_cmp.pdf) Printed circuit board component side
+* [Parts list] (https://github.com/tendigits/analog2.0/blob/master/09_vcf/vcf_parts_list.md)
+* [Analog2.0 manual vol.9 VCF production] (https://github.com/tendigits/analog2.0/blob/master/09_vcf/vcf_doc.pdf)
 
-### 回路図
-![vcf_sch.png](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/vcf_sch.png)
+### circuit diagram
+! [vcf_sch.png] (https://github.com/tendigits/analog2.0/blob/master/09_vcf/vcf_sch.png)
 
-### 初版からの変更点
-* トランジスタ
-    * 2SC1815 -> 2N3904
-* [回路の変更あり](https://github.com/naokiiwakami/analog2.0/blob/master/09_vcf/doc/vcf_change.md)
+### Changes from the first edition
+* Transistor
+     * 2SC1815-> 2N3904
+* [Circuit changed] (https://github.com/tendigits/analog2.0/blob/master/09_vcf/doc/vcf_change.md)

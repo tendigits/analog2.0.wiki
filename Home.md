@@ -1,20 +1,19 @@
-# Analog2.0 とは
-Analog2.0 は、はじめての人でも作りやすいように設計されたモジュラーシステムシンセサイザーです。
+# What is Analog 2.0?
+Analog2.0 is a modular system synthesizer designed to be easy to make even for first-time users.
 
-アナログです。
+It's analog. 
 
-回路はできるだけわかりやすいように、奇抜さをさけて設計しました。
+The circuit was designed to be as straightforward as possible, avoiding quirks.
 
-モジュラーとはいえ、「電源入れたらすぐ弾ける」のが好きなので、作例では内部結線してパッチしなくても音が出るようになっています。
+Even though it's modular, I like "it can be played as soon as the power is turned on", so in the example, the sound comes out without internal wiring and patching.
 
-でもパッチするともっとおもしろいです。
+But patching it is even more interesting. 
 
-![analog2.0](https://github.com/naokiiwakami/analog2.0/blob/master/doc/analog20_m.jpg)
+![analog2.0](https://github.com/tendigits/analog2.0/blob/master/doc/analog20_m.jpg)
 
-# このサイトについて
+# About this website
 
-このサイトでは、Analog2.0 の製作をサポートする情報を提供しています。
-ここは、プロジェクト Wiki のトップページです。このページを起点にして各モジュールの Wiki ページにアクセスできます。
-製作に使うファイルは、GitHub 上で公開しています。リポジトリのトップページは
+This site provides information to support the production of Analog2.0.
+This is the top page of the Project Wiki. Starting from this page, you can access the Wiki page for each module.
+The files used for production are available on GitHub. The top page of the (original) repository is
 https://github.com/naokiiwakami/analog2.0
-です。

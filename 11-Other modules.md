@@ -1,8 +1,8 @@
-書籍「達人と作るアナログシンセサイザー自作入門」の第五章で紹介した、「その他のモジュール」の情報です
+Information on "Other Modules" introduced in Chapter 5 of the book "Introduction to Analog Synthesizers Made with Masters"
 
-* [リングモジュレータ](https://github.com/naokiiwakami/analog2.0/tree/master/others/ring_modulator)
-* [グラフィックイコライザ](https://github.com/naokiiwakami/analog2.0/tree/master/others/graphic_equalizer)
-* [レゾネータ](https://github.com/naokiiwakami/analog2.0/tree/master/others/resonator)
-* [フェイズシフタ](https://github.com/naokiiwakami/analog2.0/tree/master/others/phase_shifter)
-* [ゲートディレイ](https://github.com/naokiiwakami/analog2.0/tree/master/others/gate_delay)
-* [アナログシーケンサ](https://github.com/naokiiwakami/analog2.0/tree/master/others/analog_sequencer)
+* [Ring Modulator] (https://github.com/tendigits/analog2.0/tree/master/others/ring_modulator)
+* [Graphic Equalizer] (https://github.com/tendigits/analog2.0/tree/master/others/graphic_equalizer)
+* [Resonator] (https://github.com/tendigits/analog2.0/tree/master/others/resonator)
+* [Phase shifter] (https://github.com/tendigits/analog2.0/tree/master/others/phase_shifter)
+* [Gate Delay] (https://github.com/tendigits/analog2.0/tree/master/others/gate_delay)
+* [Analog Sequencer] (https://github.com/tendigits/analog2.0/tree/master/others/analog_sequencer)
